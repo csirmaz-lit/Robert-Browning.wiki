@@ -1,1 +1,1 @@
-Hello [[link|Two#heading]] to two
+Hello [[Two#heading|link]] to two
